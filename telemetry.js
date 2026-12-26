@@ -12,7 +12,7 @@
  let active=false;
  function send(action){
   if(!active)return;
-  fetch('https://medsafe-count-vt.leapingmelon1.chatgpt.site/count',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({source:tag,action})}).catch(()=>{});
+  fetch('https://medsafe-count-vt.medsafe-channel-count.workers.dev/count',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({source:tag,action})}).catch(()=>{});
  }
  document.getElementById('yes').onclick=()=>{if(active)return;active=true;panel.hidden=true;send('view')};
  document.getElementById('no').onclick=()=>{active=false;panel.hidden=true};
